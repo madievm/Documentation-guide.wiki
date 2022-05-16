@@ -1,0 +1,1 @@
+[Strategy](https://github.com/madievm/Documentation-guide/wiki/Outline-a-documentation-strategy)
