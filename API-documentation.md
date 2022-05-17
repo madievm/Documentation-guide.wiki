@@ -1,4 +1,4 @@
-Documenting structured data. The foundation of Web API documentation. 
+To document structured data is the foundation of Web API documentation. 
 
 API documentation is different than end-user documentation.
 
@@ -6,7 +6,7 @@ Exercise files. Download to desktop.
 
 ***
 
-Why 
+_Why_ 
 
 Application Programming Interface
 How two pieces of software communicate with each other. 
