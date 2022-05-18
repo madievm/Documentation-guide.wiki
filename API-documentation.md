@@ -51,12 +51,12 @@ Two main data formats:
 
 - XML<br>
 `<root>`<br>
-&nbsp; `<name>Madeleine</name>`<br>
-&nbsp; &nbsp;`<city>Stockholm</city>`<br>
-&nbsp; &nbsp;`<hobby>APIs</hobby>`<br>
+&nbsp;&nbsp; &nbsp;&nbsp; `<name>Madeleine</name>`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`<city>Stockholm</city>`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`<hobby>APIs</hobby>`<br>
 
 - JSON<br>
-`{`
+`{`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`"name": "Madeleine"`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`"city": "Stockholm"`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`"hobby": "APIs"`<br>
