@@ -61,6 +61,13 @@ Two main data formats:
 &nbsp; &nbsp;&nbsp; &nbsp;`"city": "Stockholm"`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`"hobby": "APIs"`<br>
 `}`
+JavaScriptObject Notation
+Formats the data like an object in JavaScript so it can be easily used in web project
+
+Made up of key-value pairs
+Must be inside a quote, separate by a colon
+Key-value pairs are separated by comma
+All key-value pairs are contained inside curly brackets.
 
 ***
 
