@@ -50,10 +50,10 @@ After we make a request to the server, the server will send back data to us.
 Two main data formats:
 
 - XML
-`<root>
-<name>Madeleine</name>
-<city>Stockholm</city>
-<hobby>APIs</hobby>`
+`<root>`
+`<name>Madeleine</name>`
+`<city>Stockholm</city>`
+`<hobby>APIs</hobby>`
 
 
 
