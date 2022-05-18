@@ -49,11 +49,11 @@ After we make a request to the server, the server will send back data to us.
 
 Two main data formats:
 
-- XML
+- XML<br>
 `<root>`<br>
-`<name>Madeleine</name>`<br>
-`<city>Stockholm</city>`<br>
-`<hobby>APIs</hobby>`<br>
+&nbsp;`<name>Madeleine</name>`<br>
+&nbsp;`<city>Stockholm</city>`<br>
+&nbsp;`<hobby>APIs</hobby>`<br>
 
 
 
