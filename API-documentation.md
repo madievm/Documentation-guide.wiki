@@ -31,8 +31,7 @@ Send a GET request to the server
 ↓
 Server
 
-Now GET is just one of the things we can ask of the server in our request. 
-There are a number of request options using the HTTP protocol, and they are often referred to as verbs. 
+GET is only one of the requests. There are a number of request options using the HTTP protocol, and they are often referred to as verbs. 
 
 #### HTTP Request Verbs
 Request action options
@@ -47,6 +46,16 @@ DELETE - To delete data from the server.
 After we make a request to the server, the server will send back data to us. 
 
 **What format will that data come in?**
+
+Two main data formats:
+
+- XML
+`<root>
+<name>Madeleine</name>
+<city>Stockholm</city>
+<hobby>APIs</hobby>`
+
+
 
 
 ***
