@@ -1,10 +1,20 @@
+##Introductioni to Web APIs
+
 API = Application Programming Interface
 How two pieces of software communicate with each other.
 
 To document structured data is the foundation of Web API documentation. 
+
 API documentation is different than end-user documentation.
 
-Exercise files. Download to desktop.
+It is a menu of what to order. 
+You tell the server what you like, and it is brought to you.
+
+Data is obtained through an API by companies publishing documentation indicating which data is available and how to request it. 
+
+An integrated development environment (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI).
+
+SOP is a protocol intended to provide security for APIs. 
 
 ***
 
