@@ -55,8 +55,12 @@ Two main data formats:
 &nbsp; &nbsp;`<city>Stockholm</city>`<br>
 &nbsp; &nbsp;`<hobby>APIs</hobby>`<br>
 
-
-
+- JSON<br>
+`{`
+&nbsp; &nbsp;&nbsp; &nbsp;`"name": "Madeleine"`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`"city": "Stockholm"`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`"hobby": "APIs"`<br>
+`}`
 
 ***
 
