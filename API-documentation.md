@@ -51,7 +51,7 @@ Two main data formats:
 
 - XML<br>
 `<root>`<br>
-&nbsp;&nbsp; &nbsp;&nbsp; `**<name>**Madeleine</name>`<br>
+&nbsp;&nbsp; &nbsp;&nbsp; `**<name>** Madeleine</name>`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`<city>Stockholm</city>`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`<hobby>APIs</hobby>`<br>
 
