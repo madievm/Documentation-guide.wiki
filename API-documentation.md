@@ -10,7 +10,12 @@ API documentation is different than end-user documentation.
 It is a menu of what to order. 
 You tell the server what you like, and it is brought to you.
 
-Data is obtained through an API by companies publishing documentation indicating which data is available and how to request it. 
+You would like to GET data. 
+Companies provide data through the use of their APIs. 
+Companies provide documentation (a menu) that explains what data is available, and how to ask for and GET that data. 
+You request the data you want from the API and it goes and gets it for you, like a server at a restaurant. 
+
+In other words: Data is obtained through an API by companies publishing documentation indicating which data is available and how to request it. 
 
 An integrated development environment (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI).
 
