@@ -21,6 +21,34 @@ An integrated development environment (IDE) is software for building application
 
 SOP is a protocol intended to provide security for APIs. 
 
+###The request and response cycle
+
+###Request
+
+The client: you and your web browser. 
+↓
+Send a GET request to the server
+↓
+Server
+
+Now GET is just one of the things we can ask of the server in our request. 
+There are a number of request options using the HTTP protocol, and they are often referred to as verbs. 
+
+####HTTP Request Verbs
+Request action options
+
+GET - Most common. To GET data sent to you. 
+POST - To request update data on the server.
+PUT - To add completely new data to the server. 
+DELETE - To delete data from the server. 
+
+###Response
+
+After we make a request to the server, the server will send back data to us. 
+
+**What format will that data come in?**
+
+
 ***
 
 **Why do we need good API documentation?**
